@@ -33,7 +33,7 @@
 </script>
 
 <svelte:head>
-  <title>Audio Files Portfolio | Jack Walker</title>
+  <title>Audio Files Portfolio | Casey Wetherbee</title>
   <meta
     name="description"
     content="A portfolio of my coursework in Audio Files, the upper-level audio course at the CUNY Craig Newmark Graduate School of Journalism."
@@ -41,8 +41,8 @@
 </svelte:head>
 
 <StoryHeader
-  headline="Jack Walker vs. Audio Files"
-  accentText="Audio Files"
+  headline="Casey Wetherbee: urban climate reporter, AudioFiles"
+  accentText="AudioFiles"
   subheadline="Reporting. Producing. Hosting. Mingling. I really did it all."
   byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | December 13, 2026"
   imageSrc="/photos/jack-filter-crop.jpg"
