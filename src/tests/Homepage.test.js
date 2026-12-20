@@ -28,7 +28,7 @@ describe('Homepage', () => {
         'https://www.advocate.com/news/culture/lgbtq-wikipedia-editor-conference-montreal',
         'https://www.nycitynewsservice.com/2026/11/12/can-ai-advertising-help-save-small-businesses/',
         'https://www.thecityreporter.nyc/2026/10/29/broker-fee-violations-apartment-hunt-tenants-fare-act/',
-        'https://gaycitynews.com',
+        'https://gaycitynews.com/indie-arcade-bar-brooklyn-queer-gaming-hub/',
       ])
     );
   });
