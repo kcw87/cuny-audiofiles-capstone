@@ -60,12 +60,8 @@
     </p>
 
     <p>
-      Taking part in the class has meant supporting the show’s operations on a
-      weekly basis. I’ve reported five news stories; produced two episodes;
-      coordinated a pair of on-air interviews; created seven <a
-        href="https://www.instagram.com/audiofiles/">social media posts</a
-      >; helped report one vox pop segment; operated our studio cameras whenever I 
-      can; and hosted one episode of the show myself.
+      The show was an exercise in teamwork, and each of us rotated roles, which gave me the opportunity to produce, host, and 
+      report different stories each week.
     </p>
 
     <p>
