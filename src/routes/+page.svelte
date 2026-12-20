@@ -43,24 +43,20 @@
 <StoryHeader
   headline="Casey Wetherbee: urban climate reporter, AudioFiles"
   accentText="AudioFiles"
-  subheadline="Reporting. Producing. Hosting. Mingling. I really did it all."
-  byline="By <strong><a href='https://jackwalker.xyz'>Jack Walker</a></strong> | December 13, 2026"
-  imageSrc="/photos/jack-filter-crop.jpg"
-  imageAlt="Two people in a radio studio smile at the camera."
-  imageCredit="Irene Adeline Milanez"
+  subheadline="Exploring the built environment of New York City"
+  byline="By <strong>Casey Wetherbee</strong> | December 20, 2026"
+  imageSrc="/photos/casey.jpeg"
+  imageAlt="Handsome reporter smiles holding two microphones, outdoors."
+  imageCredit="Chih-Lan Lu"
 />
 
 <NarrativeRail align="wide" compact={true}>
   <ArticleBody>
     <p>
-      For the past four months, I’ve capped off my graduate studies as a student
-      staff member on the radio news magazine <a
+      Audio was not something that I expected to fall in love with going into grad school, but 
+      it's been a skill that I have honed over the last year and a half. As a staff reporter on the radio news magazine <a
         href="https://www.audiofilespodcast.com/">Audio Files</a
-      >. The show is part of Audio News Magazine, the uppermost course on the
-      <a
-        href="https://www.journalism.cuny.edu/future-students/academic-programs/specialties/audio-journalism/"
-        >audio journalism track</a
-      > at the Craig Newmark Graduate School of Journalism at CUNY.
+      >, I specialized in reporting on the nexus of housing and climate issues in the greater NYC area.
     </p>
 
     <p>
