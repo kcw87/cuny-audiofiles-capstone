@@ -10,8 +10,8 @@ A simple SvelteKit starter template for ["JOUR 73361: Coding the News,"](https:/
 4. Open a terminal and run:
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
 5. Open http://localhost:5173 in your browser
@@ -37,5 +37,5 @@ When you make a page based on the storybook will publish at `https://<your-githu
 ### Run Storybook locally
 
 ```bash
-npm run storybook
+pnpm run storybook
 ```

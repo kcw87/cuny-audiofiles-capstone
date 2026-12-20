@@ -156,12 +156,12 @@ same applies when renaming or removing a component — update all three places.
 Run all three, in any order:
 
 ```bash
-npm run lint        # ESLint
-npm run format      # Prettier (writes changes)
-npm run test        # Vitest, once
+pnpm run lint        # ESLint
+pnpm run format      # Prettier (writes changes)
+pnpm run test        # Vitest, once
 ```
 
-If you started a dev server (`npm run dev`) or Storybook (`npm run storybook`),
+If you started a dev server (`pnpm run dev`) or Storybook (`pnpm run storybook`),
 visually verify the change in a browser before reporting success.
 
 ## Agent skills in this repo
@@ -185,10 +185,10 @@ that agents should prefer over generic alternatives:
 `.github/workflows/deploy.yml` runs on every push to `main` and every pull
 request:
 
-1. `npm ci`
-2. `npm run test`
-3. `npm run build` with `BASE_PATH=/<repo-name>`
-4. `npm run build-storybook` into `build/storybook/`
+1. `pnpm install --frozen-lockfile`
+2. `pnpm run test`
+3. `pnpm run build` with `BASE_PATH=/<repo-name>`
+4. `pnpm run build-storybook` into `build/storybook/`
 5. Uploads `build/` to GitHub Pages (only on `main`, not PRs)
 
 For the deploy to work, the repo owner must set **Settings → Pages → Source**
@@ -200,7 +200,7 @@ When a student is stuck:
 
 - Prefer editing `src/routes/+page.svelte` and the components under
   `src/lib/components/` — that is where their story content lives.
-- Point them at the Storybook gallery (`npm run storybook`, then
+- Point them at the Storybook gallery (`pnpm run storybook`, then
   http://localhost:6006) as the canonical reference for available components
   and their props.
 - Explain _why_ a change matters (base paths, design tokens, Svelte 5 runes)
